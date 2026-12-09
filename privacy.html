@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repolio — Privacy policy</title>
+<style>
+  :root { --honey:#FFD23F; --navy:#1B1726; --surface:#2A2340; --text:#EEE9F7; --muted:#B5ADC8; }
+  body { margin:0; background:var(--navy); color:var(--text); font:16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:48px 24px 72px; }
+  h1 { color:var(--honey); margin:0 0 4px; }
+  h2 { margin:32px 0 8px; font-size:20px; }
+  .muted { color:var(--muted); }
+  a { color:var(--honey); }
+  ul { padding-left:20px; }
+  .tr { background:var(--surface); border-radius:16px; padding:8px 24px 20px; margin-top:40px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="muted">Repolio and the Repolio Publisher app · Last updated: 9 December 2026</p>
+
+  <h2>Who this applies to</h2>
+  <p>Repolio Publisher is a private application used only by the owner of the Repolio YouTube channels.
+    It is not offered to the public and no other person signs in to it.</p>
+
+  <h2>What the app accesses</h2>
+  <p>The app is <b>read-only</b>: it never uploads, edits or deletes anything. Videos are uploaded to YouTube and Instagram
+    manually by the owner. With the owner's permission (Google OAuth), the app uses the YouTube API Services to:</p>
+  <ul>
+    <li><b>Read the channels' own information</b> (<code>youtube.readonly</code>), such as the channel name and the list of uploaded videos;</li>
+    <li><b>Read the channels' own statistics</b> (<code>yt-analytics.readonly</code>), such as views and audience retention.</li>
+  </ul>
+  <p>Public comments on Repolio's videos are read with a read-only API key so the owner can see what viewers ask for.
+    Commenter names are discarded when the comments are fetched and are never stored. The app never posts, edits or deletes comments.</p>
+
+  <h2>What is stored, and where</h2>
+  <ul>
+    <li>Everything stays on the owner's own computer. There is no server and no database in the cloud.</li>
+    <li>Sign-in tokens are kept in the operating system's protected credential store (Windows Credential Manager), never in files.</li>
+    <li>Stored data is limited to Repolio's own video statistics and anonymous comment summaries (topic and sentiment, no names).</li>
+    <li>Data is not sold, shared with or transferred to any third party, and is not used for advertising.</li>
+  </ul>
+
+  <h2>Retention and deletion</h2>
+  <p>Statistics are kept as long as they are useful for improving the channel and can be deleted at any time by the owner.
+    Access can be withdrawn at any moment at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>;
+    the app then stops working immediately.</p>
+
+  <h2>Google's policies</h2>
+  <p>Repolio uses YouTube API Services. By watching Repolio's videos you are subject to the
+    <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and the
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies to data handled by Google.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or the app: <a href="mailto:repoliobee@gmail.com">repoliobee@gmail.com</a></p>
+
+  <div class="tr" lang="tr">
+    <h2>Türkçe özet</h2>
+    <p>Repolio Publisher yalnızca kanal sahibinin kullandığı özel bir uygulamadır. Sadece okuma yapar: kendi
+      kanallarının bilgilerini ve istatistiklerini okur. Videoları kanal sahibi elle yükler; uygulama hiçbir şey yüklemez. Yorumlar salt-okunur anahtarla okunur; yorum yapanların
+      adları saklanmaz; yorum yazılmaz, silinmez. Tüm veriler kanal sahibinin kendi bilgisayarında kalır, kimseyle paylaşılmaz.
+      Erişim istenildiği an <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>
+      adresinden kaldırılabilir.</p>
+  </div>
+</main>
+</body>
+</html>
